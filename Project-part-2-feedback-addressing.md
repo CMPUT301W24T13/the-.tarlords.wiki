@@ -17,7 +17,7 @@ Decent work overall, but the storyboard and UI mockup need some adjustments.
 
 # Address:
 
-Updates to the UI mockup and storyboard are done
+Updates to the UI mockup and storyboard are done. Refer to the new UI Mockup and Storyboard
 
 1 - Future requirements noted in Product Backlog
 
