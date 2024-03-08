@@ -1,4 +1,4 @@
-Feedback: 
+# Feedback:
 
 1 - Requirements that are intended for release at the halfway point have not been noted.
 
@@ -15,7 +15,7 @@ Feedback:
 Decent work overall, but the storyboard and UI mockup need some adjustments.
 
 
-Address:
+# Address:
 
 Updates to the UI mockup and storyboard are done
 
