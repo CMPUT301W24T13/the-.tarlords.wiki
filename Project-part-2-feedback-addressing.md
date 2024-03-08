@@ -19,7 +19,7 @@ Decent work overall, but the storyboard and UI mockup need some adjustments.
 
 Updates to the UI mockup and storyboard are done
 
-1 - 
+1 - Future requirements noted in Product Backlog
 
 2 - UI mockup and storyboard are now separated
 
