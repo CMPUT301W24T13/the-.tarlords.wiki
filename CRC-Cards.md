@@ -1,1 +1,1 @@
-Complete CRC cards of the classes used for this project can be found under docs or through this link: doc/CRC.pdf
+Complete CRC cards of the classes used for this project can be found under docs or through this link: [doc/CRC.pdf](https://github.com/CMPUT301W24T13/the-.tarlords/blob/c947deefc7fc43cf83fb0a0c6e6ac28d2dc856c3/doc/CRC.pdf)
