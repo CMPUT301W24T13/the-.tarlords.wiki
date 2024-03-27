@@ -1,3 +1,4 @@
-Storyboard diagram of App layout and activity paths can be found under docs or through this link: [doc/Storyboard Flows.pdf](https://github.com/CMPUT301W24T13/the-.tarlords/blob/c947deefc7fc43cf83fb0a0c6e6ac28d2dc856c3/doc/Storyboard%20Flows.pdf)
 
-*note the project is ongoing at this point and the storyboard is subject to updates.
+
+
+<img width="3534" alt="StoryBoard" src="https://github.com/CMPUT301W24T13/the-.tarlords/assets/144485850/884a8371-d181-40fd-a7cf-d17ad15857a8">
