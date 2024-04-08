@@ -1,4 +1,1 @@
-
-<img width="8997" alt="StoryBoard (Part 4) - 4 1" src="https://github.com/CMPUT301W24T13/the-.tarlords/assets/144574016/b0afa3f6-54e4-41e1-9b94-e468c3efd545">
-
-<img width="4111" alt="StoryBoard (Part 4) - 4 2" src="https://github.com/CMPUT301W24T13/the-.tarlords/assets/144574016/46011f16-0d2b-4f88-a2a6-e5f76a93abe9">
+A full storyboard for this project can be found under docs or through this link: [doc/projectPart4/StoryBoard (Part 4).png](https://github.com/CMPUT301W24T13/the-.tarlords/blob/9daa0616e0b56b60b40836b181145fe2db353a46/doc/projectPart4/StoryBoard%20(Part%204).png)
