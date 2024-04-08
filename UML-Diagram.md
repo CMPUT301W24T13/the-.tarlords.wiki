@@ -1,1 +1,1 @@
-A complete UML diagram for this project can be found under docs or through this link:
+A complete UML diagram for this project can be found under docs or through this link: [doc/projectPart4/UML Diagram (Part 4).png](https://github.com/CMPUT301W24T13/the-.tarlords/blob/7471d002cd8868bbbb2cad9345b2517738cbf461/doc/projectPart4/UML%20Diagram%20(Part%204).png)
