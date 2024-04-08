@@ -60,19 +60,35 @@ Grade: 6 (Unsatisfactory)
 
 # Address
 
-1 -
-2 -
-3 -
-4 -
-5 -
-6 -
-7 -
-8 -
-9 -
-10 -
-11 -
-12 -
-13 -
-14 -
-15 -
-16 -
+1 - ~
+
+2 - Storyboard now references user story number
+
+3 - Builds should now work for different android versions
+
+4,5 - Navigation crash bugs are now resolved
+
+6 - All requirements now done
+
+7 - Javadocs are now generated and provided
+
+8 - ~
+
+9 - Intent tests and unit tests are now provided in the directory
+
+10 - UML diagram now connects everything
+
+11 - ~
+
+12 - All requirements are now shown in the UI mockup and storyboard
+
+13 - Software is now used to draw the arrows
+
+14 - Product backlog is now showing what each member's task is
+
+15 - Many fixes to bugs that caused the app to crash
+
+16 - ~
+
+17 - Storyboard, UI and UML are now inside of the docs folder and link to the wiki
+
